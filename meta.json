@@ -1,0 +1,30 @@
+{
+  "schema": 3,
+  "generated_at": "2026-12-05T09:36:07.541214Z",
+  "counts": {
+    "total": 152,
+    "http": 51,
+    "socks4": 0,
+    "socks5": 101,
+    "elite": 151,
+    "anonymous": 1,
+    "ssl": 98,
+    "fast": 35,
+    "best": 18,
+    "verified": 152,
+    "premium": 39,
+    "residential": 92,
+    "datacenter": 60,
+    "unknown_hosting": 0,
+    "countries": 27
+  },
+  "avg_latency": 1.487,
+  "quality": {
+    "verified_ratio": 1.0,
+    "premium_ratio": 0.2566,
+    "previous_snapshot_total": 138,
+    "survival_rate": 0.8406,
+    "churn_rate": 0.1594,
+    "note": "verified = traffic was PROVEN to route through the proxy (public IP fetched through it, different from our own). premium = verified + stable streak + RTT <= 1s + TLS-capable. survival_rate = fraction of the previous run's list still alive this run; free lists churn fast by nature."
+  }
+}

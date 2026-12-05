@@ -1,0 +1,153 @@
+address,ip,port,protocol,anonymity,latency,ssl_supported,verified_exit,premium,country_code,country_name,hosting,as_name,org,target_ok,target_latency
+138.68.60.8:3128,138.68.60.8,3128,http,elite,0.102,True,True,True,US,United States,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+138.68.60.8:1080,138.68.60.8,1080,socks5,elite,0.106,True,True,True,US,United States,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+20.98.234.24:8080,20.98.234.24,8080,http,elite,0.133,True,True,True,US,United States,datacenter,AS8075 Microsoft Corporation,Microsoft Azure Cloud (eastus2),False,0.0
+198.199.86.11:3128,198.199.86.11,3128,http,elite,0.146,True,True,True,US,United States,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+209.97.150.167:3128,209.97.150.167,3128,http,elite,0.147,True,True,True,US,United States,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+159.203.61.169:3128,159.203.61.169,3128,http,elite,0.185,True,True,True,CA,Canada,datacenter,"AS14061 DigitalOcean, LLC",Digital Ocean,False,0.0
+34.43.46.91:80,34.43.46.91,80,http,elite,0.207,True,True,True,US,United States,datacenter,AS396982 Google LLC,Google LLC,False,0.0
+209.97.150.167:1080,209.97.150.167,1080,socks5,elite,0.295,True,True,True,US,United States,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+159.203.61.169:1080,159.203.61.169,1080,socks5,elite,0.325,True,True,True,CA,Canada,datacenter,"AS14061 DigitalOcean, LLC",Digital Ocean,False,0.0
+134.209.29.120:3128,134.209.29.120,3128,http,elite,0.355,True,True,True,GB,United Kingdom,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+161.35.70.249:80,161.35.70.249,80,http,elite,0.394,True,True,True,DE,Germany,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+184.170.249.65:4145,184.170.249.65,4145,socks5,elite,0.485,True,True,True,US,United States,residential,AS46562 Performive LLC,Performive LLC,False,0.0
+184.170.245.148:4145,184.170.245.148,4145,socks5,elite,0.49,True,True,True,US,United States,residential,AS46562 Performive LLC,Performive LLC,False,0.0
+216.105.130.131:4145,216.105.130.131,4145,socks5,elite,0.493,True,True,True,US,United States,residential,AS20081 NET2ATLANTA.COM LLC,NET2ATLANTA.COM LLC,False,0.0
+184.170.251.30:11288,184.170.251.30,11288,socks5,elite,0.495,True,True,True,US,United States,residential,AS46562 Performive LLC,Performive LLC,False,0.0
+216.105.128.144:4145,216.105.128.144,4145,socks5,elite,0.502,True,True,True,US,United States,residential,AS20081 NET2ATLANTA.COM LLC,NET2ATLANTA.COM LLC,False,0.0
+199.66.183.251:4145,199.66.183.251,4145,socks5,elite,0.506,True,True,True,US,United States,residential,AS20081 NET2ATLANTA.COM LLC,NET2ATLANTA.COM LLC,False,0.0
+199.66.183.226:4145,199.66.183.226,4145,socks5,elite,0.513,True,True,True,US,United States,residential,AS20081 NET2ATLANTA.COM LLC,NET2ATLANTA.COM LLC,False,0.0
+199.66.182.243:4145,199.66.182.243,4145,socks5,elite,0.52,True,True,True,US,United States,residential,AS20081 NET2ATLANTA.COM LLC,NET2ATLANTA.COM LLC,False,0.0
+216.105.143.146:4145,216.105.143.146,4145,socks5,elite,0.523,True,True,True,US,United States,residential,AS20081 NET2ATLANTA.COM LLC,NET2ATLANTA.COM LLC,False,0.0
+52.56.143.248:3128,52.56.143.248,3128,socks5,elite,0.558,True,True,True,GB,United Kingdom,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-west-2),False,0.0
+198.199.86.11:1080,198.199.86.11,1080,socks5,elite,0.561,True,True,True,US,United States,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+4.144.146.21:80,4.144.146.21,80,http,elite,0.568,True,True,True,SG,Singapore,datacenter,AS8075 Microsoft Corporation,Microsoft Azure Cloud (southeastasia),False,0.0
+128.199.202.122:8080,128.199.202.122,8080,http,elite,0.594,True,True,True,SG,Singapore,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+139.162.78.109:1080,139.162.78.109,1080,socks5,elite,0.597,True,True,True,JP,Japan,datacenter,AS63949 Akamai Connected Cloud,Linode,False,0.0
+184.182.240.211:4145,184.182.240.211,4145,socks5,elite,0.601,True,True,True,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications Inc.,False,0.0
+184.185.2.12:4145,184.185.2.12,4145,socks5,elite,0.61,True,True,True,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications Inc.,False,0.0
+134.209.29.120:1080,134.209.29.120,1080,socks5,elite,0.612,True,True,True,GB,United Kingdom,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+20.235.56.94:8080,20.235.56.94,8080,http,elite,0.618,True,True,True,IN,India,datacenter,AS8075 Microsoft Corporation,Microsoft Azure Cloud (southindia),False,0.0
+184.181.178.33:4145,184.181.178.33,4145,socks5,elite,0.624,True,True,True,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications,False,0.0
+174.75.211.222:4145,174.75.211.222,4145,socks5,elite,0.662,True,True,True,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications,False,0.0
+5.255.113.177:1080,5.255.113.177,1080,socks5,elite,0.668,True,True,True,NL,The Netherlands,residential,AS60404 Liteserver,TIG,False,0.0
+139.59.1.14:8080,139.59.1.14,8080,http,elite,0.675,True,True,True,IN,India,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+158.58.187.50:3128,158.58.187.50,3128,http,elite,0.676,True,True,True,IR,Iran,residential,AS57497 Faraso Samaneh Pasargad Ltd.,Raya Negar Radin Namdar Information and Technology Company,False,0.0
+161.35.70.249:1080,161.35.70.249,1080,socks5,elite,0.698,True,True,True,DE,Germany,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+43.108.84.178:1080,43.108.84.178,1080,socks5,elite,0.715,True,True,True,KR,South Korea,datacenter,"AS45102 Alibaba (US) Technology Co., Ltd.",Alibaba.com LLC,False,0.0
+123.58.219.171:10808,123.58.219.171,10808,socks5,elite,0.823,True,True,True,HK,Hong Kong,residential,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,Ucloud Information Technology (hk) Limited,False,0.0
+101.36.104.46:10808,101.36.104.46,10808,socks5,elite,0.914,True,True,True,JP,Japan,residential,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,Ucloud Information Technology,False,0.0
+128.199.202.122:1080,128.199.202.122,1080,socks5,elite,0.956,True,True,True,SG,Singapore,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+204.194.54.68:1080,204.194.54.68,1080,socks5,elite,0.16,True,True,False,US,United States,residential,AS140869 Turing Group Limited,Decision Focus Incorporated,False,0.0
+64.188.29.191:8080,64.188.29.191,8080,http,elite,0.162,False,True,False,US,United States,residential,AS36352 HostPapa,Ipxo LLC,False,0.0
+104.200.152.30:4145,104.200.152.30,4145,socks5,elite,0.176,False,True,False,US,United States,residential,AS46562 Performive LLC,Total Server Solutions L.L.C.,False,0.0
+104.37.135.145:4145,104.37.135.145,4145,socks5,elite,0.177,False,True,False,US,United States,residential,AS46562 Performive LLC,Performive LLC,False,0.0
+107.181.168.145:4145,107.181.168.145,4145,socks5,elite,0.177,False,True,False,US,United States,residential,AS46562 Performive LLC,Performive LLC,False,0.0
+104.200.135.46:4145,104.200.135.46,4145,socks5,elite,0.182,False,True,False,US,United States,residential,AS46562 Performive LLC,Total Server Solutions L.L.C.,False,0.0
+107.181.161.81:4145,107.181.161.81,4145,socks5,elite,0.183,False,True,False,US,United States,residential,AS46562 Performive LLC,Total Server Solutions L.L.C,False,0.0
+12.50.107.217:80,12.50.107.217,80,http,elite,0.208,False,True,False,US,United States,residential,"AS7018 AT&T Enterprises, LLC",Loxahatchee - Tequesta,False,0.0
+107.152.98.5:4145,107.152.98.5,4145,socks5,elite,0.208,False,True,False,US,United States,residential,AS46562 Performive LLC,Performive LLC,False,0.0
+12.50.107.219:80,12.50.107.219,80,http,elite,0.214,False,True,False,US,United States,residential,"AS7018 AT&T Enterprises, LLC",Loxahatchee - Tequesta,False,0.0
+50.210.166.34:80,50.210.166.34,80,http,elite,0.215,False,True,False,US,United States,residential,"AS7922 Comcast Cable Communications, LLC","Comcast Cable Communications, LLC",False,0.0
+12.50.107.220:80,12.50.107.220,80,http,elite,0.216,False,True,False,US,United States,residential,"AS7018 AT&T Enterprises, LLC",Loxahatchee - Tequesta,False,0.0
+12.50.107.221:80,12.50.107.221,80,http,elite,0.216,False,True,False,US,United States,residential,"AS7018 AT&T Enterprises, LLC",Loxahatchee - Tequesta,False,0.0
+139.162.78.109:8080,139.162.78.109,8080,http,elite,0.375,True,True,False,JP,Japan,datacenter,AS63949 Akamai Connected Cloud,Linode,False,0.0
+103.88.234.239:40011,103.88.234.239,40011,socks5,elite,0.384,False,True,False,MX,Mexico,residential,AS396356 Latitude.sh,Latitude.sh,False,0.0
+45.195.104.6:80,45.195.104.6,80,http,elite,0.46,False,True,False,CO,Colombia,residential,AS273020 IN QUALITY TELECOMUNICATIONS S.A.S. ZOMAC BIC,Inqtel SAS,False,0.0
+72.56.73.23:80,72.56.73.23,80,http,elite,0.476,False,True,False,NL,The Netherlands,residential,"AS210976 Timeweb, LLP","Timeweb, LLP",False,0.0
+184.170.248.5:4145,184.170.248.5,4145,socks5,elite,0.485,True,True,False,US,United States,residential,AS46562 Performive LLC,Performive LLC,False,0.0
+80.74.54.148:3128,80.74.54.148,3128,http,elite,0.49,False,True,False,DE,Germany,residential,AS60294 Deutsche Glasfaser Wholesale GmbH,inexio Informationstechnologie und Telekommunikation Gmbh,False,0.0
+185.135.69.34:80,185.135.69.34,80,http,anonymous,0.498,False,True,False,IQ,Iraq,residential,AS205889 Giga Nineveh for internet services Ltd,Giganet Telecom,False,0.0
+109.199.119.160:80,109.199.119.160,80,http,elite,0.505,False,True,False,FR,France,datacenter,AS51167 Contabo GmbH,Contabo GmbH,False,0.0
+199.66.182.232:4145,199.66.182.232,4145,socks5,elite,0.508,False,True,False,US,United States,residential,AS20081 NET2ATLANTA.COM LLC,NET2ATLANTA.COM LLC,False,0.0
+54.117.6.131:1452,54.117.6.131,1452,socks5,elite,0.528,True,True,False,KR,South Korea,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-northeast-2),False,0.0
+185.49.31.205:8080,185.49.31.205,8080,http,elite,0.538,False,True,False,PL,Poland,residential,AS35179 Korbank S. A.,Korbank S. A.,False,0.0
+83.168.74.163:8080,83.168.74.163,8080,http,elite,0.547,False,True,False,PL,Poland,residential,AS35179 Korbank S. A.,Korbank,False,0.0
+13.239.253.213:20000,13.239.253.213,20000,socks5,elite,0.565,True,True,False,AU,Australia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-2),False,0.0
+85.137.90.190:80,85.137.90.190,80,http,elite,0.602,False,True,False,NL,The Netherlands,residential,AS216154 CLODO CLOUD SERVICE CO. L.L.C,Clodo Cloud Service CO. L.L.C,False,0.0
+174.77.111.197:4145,174.77.111.197,4145,socks5,elite,0.612,False,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications,False,0.0
+184.182.240.12:4145,184.182.240.12,4145,socks5,elite,0.612,True,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications Inc.,False,0.0
+174.64.199.79:4145,174.64.199.79,4145,socks5,elite,0.617,False,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications Inc.,False,0.0
+174.64.199.82:4145,174.64.199.82,4145,socks5,elite,0.623,False,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications Inc.,False,0.0
+70.166.167.38:57728,70.166.167.38,57728,socks5,elite,0.632,False,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications,False,0.0
+70.166.167.55:57745,70.166.167.55,57745,socks5,elite,0.639,False,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications,False,0.0
+221.153.92.39:80,221.153.92.39,80,http,elite,0.641,False,True,False,KR,South Korea,residential,AS4766 Korea Telecom,Kornet,False,0.0
+24.249.199.4:4145,24.249.199.4,4145,socks5,elite,0.645,False,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications,False,0.0
+174.75.211.193:4145,174.75.211.193,4145,socks5,elite,0.646,False,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications,False,0.0
+24.249.199.12:4145,24.249.199.12,4145,socks5,elite,0.662,False,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications,False,0.0
+174.77.111.196:4145,174.77.111.196,4145,socks5,elite,0.672,False,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications,False,0.0
+185.247.141.86:3128,185.247.141.86,3128,http,elite,0.699,True,True,False,FI,Finland,residential,AS51765 Oy Creanova Hosting Solutions Ltd.,Kontel,False,0.0
+82.152.163.180:80,82.152.163.180,80,http,elite,0.708,False,True,False,HK,Hong Kong,residential,AS202662 Hytron Network Services,Hytron Network Services Limited,False,0.0
+43.161.205.36:80,43.161.205.36,80,http,elite,0.709,True,True,False,HK,Hong Kong,datacenter,"AS132203 Tencent Building, Kejizhongyi Avenue","Tencent Cloud Computing (Beijing) Co., Ltd",False,0.0
+82.152.164.154:80,82.152.164.154,80,http,elite,0.734,False,True,False,HK,Hong Kong,residential,AS202662 Hytron Network Services,Hytron Network Services Limited,False,0.0
+82.152.163.174:80,82.152.163.174,80,http,elite,0.735,False,True,False,HK,Hong Kong,residential,AS202662 Hytron Network Services,Hytron Network Services Limited,False,0.0
+82.152.163.179:80,82.152.163.179,80,http,elite,0.737,False,True,False,HK,Hong Kong,residential,AS202662 Hytron Network Services,Hytron Network Services Limited,False,0.0
+82.152.164.229:80,82.152.164.229,80,http,elite,0.739,False,True,False,HK,Hong Kong,residential,AS202662 Hytron Network Services,Hytron Network Services Limited,False,0.0
+174.77.111.198:49547,174.77.111.198,49547,socks5,elite,0.763,False,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications,False,0.0
+203.19.38.114:1080,203.19.38.114,1080,http,elite,0.788,False,True,False,CN,China,residential,AS23764 CTGNet,China Telecom Global networks,False,0.0
+176.9.107.170:1083,176.9.107.170,1083,socks5,elite,0.797,True,True,False,DE,Germany,datacenter,AS24940 Hetzner Online GmbH,Hetzner,False,0.0
+5.255.103.55:1080,5.255.103.55,1080,socks5,elite,0.798,True,True,False,NL,The Netherlands,residential,AS60404 Liteserver,TIG,False,0.0
+97.74.87.226:80,97.74.87.226,80,http,elite,0.814,False,True,False,SG,Singapore,datacenter,"AS26496 GoDaddy.com, LLC","GoDaddy.com, LLC",False,0.0
+120.55.240.71:8647,120.55.240.71,8647,http,elite,0.821,False,True,False,CN,China,datacenter,"AS37963 Hangzhou Alibaba Advertising Co.,Ltd.","Aliyun Computing Co., LTD",False,0.0
+103.88.234.239:40016,103.88.234.239,40016,socks5,elite,0.838,True,True,False,MX,Mexico,residential,AS396356 Latitude.sh,Latitude.sh,False,0.0
+101.36.104.239:10808,101.36.104.239,10808,socks5,elite,0.913,False,True,False,JP,Japan,residential,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,Ucloud Information Technology,False,0.0
+103.88.234.239:40004,103.88.234.239,40004,socks5,elite,0.949,True,True,False,MX,Mexico,residential,AS396356 Latitude.sh,Latitude.sh,False,0.0
+113.204.79.230:9091,113.204.79.230,9091,http,elite,0.965,False,True,False,CN,China,datacenter,AS4837 CHINA UNICOM China169 Backbone,huazhenggongXS com,False,0.0
+115.127.31.66:8080,115.127.31.66,8080,http,elite,0.969,False,True,False,BD,Bangladesh,residential,AS24342 BRACNet Limited,bracNet,False,0.0
+183.60.148.6:20000,183.60.148.6,20000,socks5,elite,1.007,True,True,False,CN,China,residential,AS134763 CHINANET Guangdong province network,Chinanet GD,False,0.0
+91.107.179.68:10809,91.107.179.68,10809,socks5,elite,1.013,True,True,False,DE,Germany,datacenter,AS24940 Hetzner Online GmbH,Hetzner Online AG,False,0.0
+103.51.223.133:8080,103.51.223.133,8080,http,elite,1.022,False,True,False,IN,India,residential,AS135852 Galaxynet Connections Private Limited,ASA Galaxy  Pvt. Ltd.,False,0.0
+43.128.144.133:18080,43.128.144.133,18080,http,elite,1.065,True,True,False,KR,South Korea,datacenter,"AS132203 Tencent Building, Kejizhongyi Avenue",Tencent Cloud Computing,False,0.0
+84.205.229.213:8080,84.205.229.213,8080,socks5,elite,1.081,True,True,False,GR,Greece,residential,AS35506 INFORMATION SOCIETY S.A.,Greek Public Administration Network,False,0.0
+183.98.112.223:1080,183.98.112.223,1080,socks5,elite,1.119,True,True,False,KR,South Korea,residential,AS4766 Korea Telecom,Kornet,False,0.0
+139.59.1.14:1080,139.59.1.14,1080,socks5,elite,1.131,True,True,False,IN,India,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+103.88.234.239:40006,103.88.234.239,40006,socks5,elite,1.177,False,True,False,MX,Mexico,residential,AS396356 Latitude.sh,Latitude.sh,False,0.0
+8.218.48.35:8099,8.218.48.35,8099,socks5,elite,1.246,True,True,False,HK,Hong Kong,datacenter,"AS45102 Alibaba (US) Technology Co., Ltd.",Alibaba.com Singapore E-Commerce Private Limited,False,0.0
+111.118.179.98:1080,111.118.179.98,1080,socks5,elite,1.247,False,True,False,IN,India,residential,AS55470 Cyfuture India Pvt. Ltd.,Cyfuture India Pvt. Ltd.,False,0.0
+58.187.97.254:2118,58.187.97.254,2118,http,elite,1.32,True,True,False,VN,Vietnam,residential,AS18403 FPT Telecom Company,Vietnam Internet Network Information Center,False,0.0
+210.79.191.99:1080,210.79.191.99,1080,socks5,elite,1.359,False,True,False,ID,Indonesia,residential,AS136052 PT Cloud Hosting Indonesia,PT KEBUN NARA SANTOSA,False,0.0
+47.245.165.201:1080,47.245.165.201,1080,socks5,elite,1.382,True,True,False,DE,Germany,datacenter,"AS45102 Alibaba (US) Technology Co., Ltd.",Alibaba.com LLC,False,0.0
+158.247.125.5:9443,158.247.125.5,9443,http,elite,1.393,True,True,False,CO,Colombia,datacenter,AS31898 Oracle Corporation,Oracle Cloud Infrastructure (sa-bogota-1),False,0.0
+45.61.188.134:44499,45.61.188.134,44499,socks5,elite,1.4,True,True,False,US,United States,datacenter,AS53667 FranTech Solutions,FranTech Solutions,False,0.0
+3.134.245.77:57240,3.134.245.77,57240,socks5,elite,1.447,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+3.134.245.77:4770,3.134.245.77,4770,socks5,elite,1.449,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+13.233.172.115:8636,13.233.172.115,8636,socks5,elite,1.479,True,True,False,IN,India,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-south-1),False,0.0
+18.231.126.121:38025,18.231.126.121,38025,socks5,elite,1.514,True,True,False,BR,Brazil,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (sa-east-1),False,0.0
+47.251.166.203:1080,47.251.166.203,1080,socks5,elite,1.535,True,True,False,US,United States,datacenter,"AS45102 Alibaba (US) Technology Co., Ltd.",Alibaba Cloud - US,False,0.0
+72.49.49.11:31034,72.49.49.11,31034,socks5,elite,1.602,True,True,False,US,United States,residential,AS6181 Cincinnati Bell Telephone Company LLC,Fuse Internet Access - BRAS Norwood Region,False,0.0
+82.180.146.251:10800,82.180.146.251,10800,socks5,elite,1.652,True,True,False,IN,India,datacenter,AS141995 Contabo Asia Private Limited,Packethub S.A,False,0.0
+153.0.171.163:8085,153.0.171.163,8085,http,elite,1.661,False,True,False,CN,China,datacenter,AS4837 CHINA UNICOM China169 Backbone,China Unicom Hainan Province Network,False,0.0
+45.155.69.220:1080,45.155.69.220,1080,socks5,elite,1.767,True,True,False,NL,The Netherlands,residential,AS214927 PSB HOSTING LTD,PSB Hosting,False,0.0
+18.231.126.121:14283,18.231.126.121,14283,socks5,elite,1.85,True,True,False,BR,Brazil,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (sa-east-1),False,0.0
+5.75.133.113:10808,5.75.133.113,10808,socks5,elite,2.01,True,True,False,DE,Germany,datacenter,AS24940 Hetzner Online GmbH,Hetzner,False,0.0
+216.68.128.121:4145,216.68.128.121,4145,socks5,elite,2.096,True,True,False,US,United States,residential,AS6181 Cincinnati Bell Telephone Company LLC,Fuse Internet Access,False,0.0
+165.154.162.73:8888,165.154.162.73,8888,http,elite,2.127,True,True,False,US,United States,residential,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,Ucloud Information Technology,False,0.0
+69.61.200.104:36181,69.61.200.104,36181,socks5,elite,2.225,True,True,False,US,United States,residential,AS6181 Cincinnati Bell Telephone Company LLC,Maximum Communications,False,0.0
+137.74.12.203:1080,137.74.12.203,1080,socks5,elite,2.271,True,True,False,FR,France,datacenter,AS16276 OVH SAS,OVH,False,0.0
+103.248.228.166:5555,103.248.228.166,5555,socks5,elite,2.293,True,True,False,SG,Singapore,residential,AS38136 Akari Networks,Akari Networks Pte. Ltd,False,0.0
+66.42.224.229:41679,66.42.224.229,41679,socks5,elite,2.338,True,True,False,US,United States,residential,AS6181 Cincinnati Bell Telephone Company LLC,Altafiber,False,0.0
+103.244.243.155:3128,103.244.243.155,3128,http,elite,2.501,True,True,False,IN,India,residential,AS45804 MEGHBELA BROADBAND,Meghbela Entertainment Ltd,False,0.0
+49.13.22.249:10813,49.13.22.249,10813,socks5,elite,2.643,True,True,False,DE,Germany,datacenter,AS24940 Hetzner Online GmbH,Hetzner,False,0.0
+171.25.158.95:1080,171.25.158.95,1080,socks5,elite,2.683,True,True,False,SE,Sweden,residential,AS35100 Patrik Lagerman,Kronnet,False,0.0
+164.52.11.194:18080,164.52.11.194,18080,http,elite,2.725,False,True,False,TW,Taiwan,residential,"AS63199 CDS Global Cloud Co., Ltd",Ucul,False,0.0
+77.239.97.89:1080,77.239.97.89,1080,socks5,elite,2.801,True,True,False,DE,Germany,residential,AS216127 INTERNATIONAL HOSTING COMPANY LIMITED,nuxt.cloud hosting provider,False,0.0
+5.255.117.250:1080,5.255.117.250,1080,socks5,elite,3.13,False,True,False,NL,The Netherlands,residential,AS60404 Liteserver,TIG,False,0.0
+208.102.51.6:58208,208.102.51.6,58208,socks5,elite,3.189,True,True,False,US,United States,residential,AS6181 Cincinnati Bell Telephone Company LLC,Fuse Internet Access - MH2+,False,0.0
+35.78.212.217:14185,35.78.212.217,14185,socks5,elite,3.357,True,True,False,JP,Japan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-northeast-1),False,0.0
+84.8.248.36:8686,84.8.248.36,8686,http,elite,3.435,False,True,False,IT,Italy,datacenter,AS31898 Oracle Corporation,Oracle Corporation,False,0.0
+5.75.133.113:10805,5.75.133.113,10805,socks5,elite,3.437,True,True,False,DE,Germany,datacenter,AS24940 Hetzner Online GmbH,Hetzner,False,0.0
+160.251.176.185:1080,160.251.176.185,1080,socks5,elite,3.776,True,True,False,JP,Japan,datacenter,"AS58791 GMO Internet, Inc.","GMO Internet Group, Inc.",False,0.0
+103.81.86.170:8888,103.81.86.170,8888,http,elite,3.829,True,True,False,VN,Vietnam,residential,AS140825 Thien Quang Digital technology joint stock company,HOSTINGVIET,False,0.0
+45.77.27.98:10801,45.77.27.98,10801,socks5,elite,4.395,True,True,False,JP,Japan,datacenter,"AS20473 The Constant Company, LLC","Vultr Holdings, LLC",False,0.0
+45.77.27.98:10805,45.77.27.98,10805,socks5,elite,4.505,True,True,False,JP,Japan,datacenter,"AS20473 The Constant Company, LLC","Vultr Holdings, LLC",False,0.0
+49.13.22.249:10811,49.13.22.249,10811,socks5,elite,4.892,True,True,False,DE,Germany,datacenter,AS24940 Hetzner Online GmbH,Hetzner,False,0.0
+144.24.72.155:20202,144.24.72.155,20202,socks5,elite,4.988,True,True,False,KR,South Korea,datacenter,AS31898 Oracle Corporation,Oracle Cloud Infrastructure (ap-chuncheon-1),False,0.0
+69.87.200.101:20000,69.87.200.101,20000,socks5,elite,5.066,True,True,False,US,United States,residential,AS22552 eSited Solutions,eSited Solutions,False,0.0
+128.199.37.92:1080,128.199.37.92,1080,socks5,elite,6.275,True,True,False,NL,The Netherlands,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+5.78.181.0:9052,5.78.181.0,9052,socks5,elite,6.512,True,True,False,US,United States,datacenter,AS212317 Hetzner Online GmbH,HETZNER-DC,False,0.0
+8.218.41.24:8099,8.218.41.24,8099,socks5,elite,6.534,True,True,False,HK,Hong Kong,datacenter,"AS45102 Alibaba (US) Technology Co., Ltd.",Alibaba.com Singapore E-Commerce Private Limited,False,0.0
+107.174.30.92:1080,107.174.30.92,1080,socks5,elite,6.842,True,True,False,US,United States,residential,AS27176 DataWagon LLC,HostPapa,False,0.0
+113.249.111.67:1080,113.249.111.67,1080,socks5,elite,8.738,False,True,False,CN,China,residential,AS134420 Chongqing Telecom,Chinanet CQ,False,0.0
+184.178.172.14:4145,184.178.172.14,4145,socks5,elite,9.606,True,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications Inc.,False,0.0
+184.178.172.11:4145,184.178.172.11,4145,socks5,elite,9.609,True,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications Inc.,False,0.0
+107.174.30.93:1080,107.174.30.93,1080,socks5,elite,10.645,False,True,False,US,United States,residential,AS27176 DataWagon LLC,HostPapa,False,0.0
