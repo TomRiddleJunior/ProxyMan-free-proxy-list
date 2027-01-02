@@ -1,0 +1,300 @@
+address,ip,port,protocol,anonymity,latency,ssl_supported,verified_exit,premium,country_code,country_name,hosting,as_name,org,target_ok,target_latency
+209.97.150.167:3128,209.97.150.167,3128,http,elite,0.109,True,True,True,US,United States,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+198.199.86.11:3128,198.199.86.11,3128,http,elite,0.11,True,True,True,US,United States,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+138.68.60.8:3128,138.68.60.8,3128,http,elite,0.123,True,True,True,US,United States,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+44.249.13.48:1080,44.249.13.48,1080,socks5,elite,0.162,True,True,True,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-west-2),False,0.0
+34.221.23.6:3128,34.221.23.6,3128,socks5,elite,0.164,True,True,True,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-west-2),False,0.0
+138.68.60.8:1080,138.68.60.8,1080,socks5,elite,0.174,True,True,True,US,United States,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+159.203.61.169:3128,159.203.61.169,3128,http,elite,0.196,True,True,True,CA,Canada,datacenter,"AS14061 DigitalOcean, LLC",Digital Ocean,False,0.0
+209.97.150.167:1080,209.97.150.167,1080,socks5,elite,0.215,True,True,True,US,United States,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+104.200.135.46:4145,104.200.135.46,4145,socks5,elite,0.277,True,True,True,US,United States,residential,AS46562 Performive LLC,Total Server Solutions L.L.C.,False,0.0
+104.200.152.30:4145,104.200.152.30,4145,socks5,elite,0.278,True,True,True,US,United States,residential,AS46562 Performive LLC,Total Server Solutions L.L.C.,False,0.0
+104.37.135.145:4145,104.37.135.145,4145,socks5,elite,0.283,True,True,True,US,United States,residential,AS46562 Performive LLC,Performive LLC,False,0.0
+170.239.84.103:3128,170.239.84.103,3128,http,elite,0.301,True,True,True,CL,Chile,residential,AS52368 ZAM LTDA.,ZAM LTDA,False,0.0
+15.223.187.219:15880,15.223.187.219,15880,socks5,elite,0.307,True,True,True,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-central-1),False,0.0
+15.223.187.219:49630,15.223.187.219,49630,socks5,elite,0.307,True,True,True,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-central-1),False,0.0
+134.209.29.120:3128,134.209.29.120,3128,http,elite,0.325,True,True,True,GB,United Kingdom,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+159.203.61.169:1080,159.203.61.169,1080,socks5,elite,0.328,True,True,True,CA,Canada,datacenter,"AS14061 DigitalOcean, LLC",Digital Ocean,False,0.0
+161.35.70.249:3128,161.35.70.249,3128,http,elite,0.352,True,True,True,DE,Germany,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+139.162.78.109:3128,139.162.78.109,3128,http,elite,0.404,True,True,True,JP,Japan,datacenter,AS63949 Akamai Connected Cloud,Linode,False,0.0
+184.170.245.148:4145,184.170.245.148,4145,socks5,elite,0.415,True,True,True,US,United States,residential,AS46562 Performive LLC,Performive LLC,False,0.0
+184.170.251.30:11288,184.170.251.30,11288,socks5,elite,0.415,True,True,True,US,United States,residential,AS46562 Performive LLC,Performive LLC,False,0.0
+184.170.248.5:4145,184.170.248.5,4145,socks5,elite,0.417,True,True,True,US,United States,residential,AS46562 Performive LLC,Performive LLC,False,0.0
+198.199.86.11:1080,198.199.86.11,1080,socks5,elite,0.424,True,True,True,US,United States,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+16.146.109.84:13590,16.146.109.84,13590,socks5,elite,0.435,True,True,True,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-west-2),False,0.0
+16.146.109.84:20000,16.146.109.84,20000,socks5,elite,0.453,True,True,True,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-west-2),False,0.0
+184.185.2.12:4145,184.185.2.12,4145,socks5,elite,0.49,True,True,True,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications Inc.,False,0.0
+72.49.49.11:31034,72.49.49.11,31034,socks5,elite,0.535,True,True,True,US,United States,residential,AS6181 Cincinnati Bell Telephone Company LLC,Fuse Internet Access - BRAS Norwood Region,False,0.0
+208.102.51.6:58208,208.102.51.6,58208,socks5,elite,0.536,True,True,True,US,United States,residential,AS6181 Cincinnati Bell Telephone Company LLC,Fuse Internet Access - MH2+,False,0.0
+184.181.178.33:4145,184.181.178.33,4145,socks5,elite,0.548,True,True,True,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications,False,0.0
+15.160.16.245:12089,15.160.16.245,12089,socks5,elite,0.552,True,True,True,IT,Italy,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-south-1),False,0.0
+15.160.16.245:11883,15.160.16.245,11883,socks5,elite,0.554,True,True,True,IT,Italy,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-south-1),False,0.0
+216.68.128.121:4145,216.68.128.121,4145,socks5,elite,0.561,True,True,True,US,United States,residential,AS6181 Cincinnati Bell Telephone Company LLC,Fuse Internet Access,False,0.0
+134.209.29.120:1080,134.209.29.120,1080,socks5,elite,0.575,True,True,True,GB,United Kingdom,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+161.35.70.249:1080,161.35.70.249,1080,socks5,elite,0.604,True,True,True,DE,Germany,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+43.212.249.212:80,43.212.249.212,80,socks5,elite,0.605,True,True,True,TW,Taiwan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-east-2),False,0.0
+43.213.58.211:18538,43.213.58.211,18538,socks5,elite,0.606,True,True,True,TW,Taiwan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-east-2),False,0.0
+43.212.249.212:443,43.212.249.212,443,socks5,elite,0.609,True,True,True,TW,Taiwan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-east-2),False,0.0
+43.213.27.38:19994,43.213.27.38,19994,socks5,elite,0.62,True,True,True,TW,Taiwan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-east-2),False,0.0
+43.213.27.38:7171,43.213.27.38,7171,socks5,elite,0.627,True,True,True,TW,Taiwan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-east-2),False,0.0
+15.229.149.81:443,15.229.149.81,443,socks5,elite,0.629,True,True,True,BR,Brazil,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (sa-east-1),False,0.0
+43.212.249.212:3128,43.212.249.212,3128,socks5,elite,0.63,True,True,True,TW,Taiwan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-east-2),False,0.0
+43.213.27.38:27473,43.213.27.38,27473,socks5,elite,0.63,True,True,True,TW,Taiwan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-east-2),False,0.0
+43.213.58.211:32195,43.213.58.211,32195,socks5,elite,0.632,True,True,True,TW,Taiwan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-east-2),False,0.0
+15.229.149.81:1080,15.229.149.81,1080,socks5,elite,0.633,True,True,True,BR,Brazil,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (sa-east-1),False,0.0
+43.212.249.212:1080,43.212.249.212,1080,socks5,elite,0.634,True,True,True,TW,Taiwan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-east-2),False,0.0
+128.199.202.122:8080,128.199.202.122,8080,http,elite,0.635,True,True,True,SG,Singapore,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+3.26.199.107:42984,3.26.199.107,42984,socks5,elite,0.653,True,True,True,AU,Australia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-2),False,0.0
+139.162.78.109:1080,139.162.78.109,1080,socks5,elite,0.663,True,True,True,JP,Japan,datacenter,AS63949 Akamai Connected Cloud,Linode,False,0.0
+54.253.183.151:42635,54.253.183.151,42635,socks5,elite,0.669,True,True,True,AU,Australia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-2),False,0.0
+3.106.248.225:38502,3.106.248.225,38502,socks5,elite,0.775,True,True,True,AU,Australia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-2),False,0.0
+3.106.248.225:17810,3.106.248.225,17810,socks5,elite,0.778,True,True,True,AU,Australia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-2),False,0.0
+18.224.94.46:40983,18.224.94.46,40983,socks5,elite,0.818,True,True,True,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+54.198.140.56:31513,54.198.140.56,31513,socks5,elite,0.827,True,True,True,US,United States,datacenter,"AS14618 Amazon.com, Inc.",AWS EC2 (us-east-1),False,0.0
+183.106.215.208:1080,183.106.215.208,1080,socks5,elite,0.881,True,True,True,KR,South Korea,residential,AS4766 Korea Telecom,Kornet,False,0.0
+114.79.168.18:8080,114.79.168.18,8080,http,elite,0.882,True,True,True,IN,India,residential,AS45769 D-Vois Broadband Pvt Ltd,DVOIS,False,0.0
+128.199.202.122:1080,128.199.202.122,1080,socks5,elite,0.977,True,True,True,SG,Singapore,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+18.217.248.118:18422,18.217.248.118,18422,socks5,elite,0.126,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+18.217.248.118:7625,18.217.248.118,7625,socks5,elite,0.138,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+18.217.248.118:49011,18.217.248.118,49011,socks5,elite,0.147,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+18.222.231.188:15273,18.222.231.188,15273,socks5,elite,0.148,False,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+18.222.231.188:13589,18.222.231.188,13589,socks5,elite,0.149,False,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+18.222.231.188:21906,18.222.231.188,21906,socks5,elite,0.15,False,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+18.222.231.188:51328,18.222.231.188,51328,socks5,elite,0.152,False,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+18.222.231.188:41574,18.222.231.188,41574,socks5,elite,0.152,False,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+18.222.231.188:23168,18.222.231.188,23168,socks5,elite,0.159,False,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+18.222.231.188:59990,18.222.231.188,59990,socks5,elite,0.16,False,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+34.221.23.6:16997,34.221.23.6,16997,socks5,elite,0.165,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-west-2),False,0.0
+44.249.13.48:3128,44.249.13.48,3128,socks5,elite,0.169,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-west-2),False,0.0
+23.247.136.248:80,23.247.136.248,80,http,elite,0.207,False,True,False,US,United States,residential,AS46997 Black Mesa Corporation,Black Mesa Corporation,False,0.0
+64.188.29.191:8080,64.188.29.191,8080,http,elite,0.229,False,True,False,US,United States,residential,AS36352 HostPapa,Ipxo LLC,False,0.0
+116.203.139.209:5678,116.203.139.209,5678,http,elite,0.267,False,True,False,DE,Germany,datacenter,AS24940 Hetzner Online GmbH,Hetzner,False,0.0
+12.50.107.219:80,12.50.107.219,80,http,elite,0.288,False,True,False,US,United States,residential,"AS7018 AT&T Enterprises, LLC",Loxahatchee - Tequesta,False,0.0
+12.50.107.216:80,12.50.107.216,80,http,elite,0.289,False,True,False,US,United States,residential,"AS7018 AT&T Enterprises, LLC",Loxahatchee - Tequesta,False,0.0
+16.146.109.84:18913,16.146.109.84,18913,socks5,elite,0.306,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-west-2),False,0.0
+15.223.187.219:26845,15.223.187.219,26845,socks5,elite,0.327,False,True,False,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-central-1),False,0.0
+15.223.187.219:24496,15.223.187.219,24496,socks5,elite,0.327,False,True,False,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-central-1),False,0.0
+15.223.187.219:57317,15.223.187.219,57317,socks5,elite,0.331,False,True,False,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-central-1),False,0.0
+15.223.187.219:14011,15.223.187.219,14011,socks5,elite,0.334,True,True,False,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-central-1),False,0.0
+70.38.101.182:40000,70.38.101.182,40000,socks5,elite,0.354,False,True,False,CA,Canada,datacenter,AS32613 Leaseweb Canada Inc.,iWeb Technologies Inc,False,0.0
+181.143.237.211:8085,181.143.237.211,8085,http,elite,0.371,False,True,False,CO,Colombia,residential,AS13489 UNE EPM TELECOMUNICACIONES S.A.,EPM Telecomunicaciones S.A. E.S.P,False,0.0
+184.170.249.65:4145,184.170.249.65,4145,socks5,elite,0.411,True,True,False,US,United States,residential,AS46562 Performive LLC,Performive LLC,False,0.0
+43.162.113.87:2080,43.162.113.87,2080,socks5,elite,0.442,True,True,False,US,United States,datacenter,"AS132203 Tencent Building, Kejizhongyi Avenue","Tencent Cloud Computing (Beijing) Co., Ltd",False,0.0
+16.146.109.84:22696,16.146.109.84,22696,socks5,elite,0.449,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-west-2),False,0.0
+16.146.109.84:10417,16.146.109.84,10417,socks5,elite,0.472,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-west-2),False,0.0
+91.107.248.7:80,91.107.248.7,80,http,elite,0.481,False,True,False,DE,Germany,datacenter,AS24940 Hetzner Online GmbH,Hetzner Online AG,False,0.0
+79.110.198.179:8081,79.110.198.179,8081,http,elite,0.494,False,True,False,PL,Poland,residential,AS35179 Korbank S. A.,Korbank sp. z o.o.,False,0.0
+174.64.199.82:4145,174.64.199.82,4145,socks5,elite,0.51,False,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications Inc.,False,0.0
+184.178.172.26:4145,184.178.172.26,4145,socks5,elite,0.512,True,True,False,US,United States,residential,"AS22773 Cox Communications, LLC",Cox Communications Inc.,False,0.0
+83.168.74.163:8080,83.168.74.163,8080,http,elite,0.514,False,True,False,PL,Poland,residential,AS35179 Korbank S. A.,Korbank,False,0.0
+184.178.172.17:4145,184.178.172.17,4145,socks5,elite,0.515,True,True,False,US,United States,residential,"AS22773 Cox Communications, LLC",Cox Communications Inc.,False,0.0
+41.33.203.116:1981,41.33.203.116,1981,http,anonymous,0.519,False,True,False,EG,Egypt,residential,AS8452 TE-AS,TE Data,False,0.0
+85.214.107.177:80,85.214.107.177,80,http,elite,0.544,False,True,False,DE,Germany,residential,AS6724 Strato GmbH,Strato AG,False,0.0
+68.1.210.163:4145,68.1.210.163,4145,socks5,elite,0.552,True,True,False,US,United States,residential,"AS22773 Cox Communications, LLC",Cox Communications,False,0.0
+24.249.199.12:4145,24.249.199.12,4145,socks5,elite,0.559,False,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications,False,0.0
+95.66.138.21:8880,95.66.138.21,8880,http,elite,0.573,False,True,False,RU,Russia,residential,"AS35645 Limited Liability Company ""VLADINFO""",Limited Liability Company,False,0.0
+56.228.13.15:38097,56.228.13.15,38097,socks5,elite,0.578,True,True,False,SE,Sweden,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-north-1),False,0.0
+98.178.72.30:4145,98.178.72.30,4145,socks5,elite,0.592,False,True,False,US,United States,residential,"AS22773 Cox Communications, LLC",Cox Communications,False,0.0
+43.213.58.211:25995,43.213.58.211,25995,socks5,elite,0.601,True,True,False,TW,Taiwan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-east-2),False,0.0
+174.77.111.197:4145,174.77.111.197,4145,socks5,elite,0.611,False,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications,False,0.0
+43.213.58.211:11093,43.213.58.211,11093,socks5,elite,0.624,True,True,False,TW,Taiwan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-east-2),False,0.0
+43.213.27.38:2020,43.213.27.38,2020,socks5,elite,0.625,True,True,False,TW,Taiwan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-east-2),False,0.0
+174.77.111.196:4145,174.77.111.196,4145,socks5,elite,0.625,False,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications,False,0.0
+43.213.27.38:50293,43.213.27.38,50293,socks5,elite,0.628,True,True,False,TW,Taiwan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-east-2),False,0.0
+185.224.11.59:8080,185.224.11.59,8080,http,elite,0.63,False,True,False,RU,Russia,residential,"AS35032 LLC SIP ""NIS""","LLC SIP ""NIS""",False,0.0
+43.213.79.120:21055,43.213.79.120,21055,socks5,elite,0.634,True,True,False,TW,Taiwan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-east-2),False,0.0
+43.213.58.211:20363,43.213.58.211,20363,socks5,elite,0.635,True,True,False,TW,Taiwan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-east-2),False,0.0
+18.230.23.72:41008,18.230.23.72,41008,socks5,elite,0.635,False,True,False,BR,Brazil,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (sa-east-1),False,0.0
+43.213.79.120:49265,43.213.79.120,49265,socks5,elite,0.644,True,True,False,TW,Taiwan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-east-2),False,0.0
+18.230.23.72:41102,18.230.23.72,41102,socks5,elite,0.648,False,True,False,BR,Brazil,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (sa-east-1),False,0.0
+18.230.23.72:7013,18.230.23.72,7013,socks5,elite,0.651,False,True,False,BR,Brazil,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (sa-east-1),False,0.0
+80.74.54.148:3128,80.74.54.148,3128,http,elite,0.653,False,True,False,DE,Germany,residential,AS60294 Deutsche Glasfaser Wholesale GmbH,inexio Informationstechnologie und Telekommunikation Gmbh,False,0.0
+18.230.23.72:11982,18.230.23.72,11982,socks5,elite,0.653,False,True,False,BR,Brazil,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (sa-east-1),False,0.0
+18.230.23.72:13591,18.230.23.72,13591,socks5,elite,0.653,False,True,False,BR,Brazil,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (sa-east-1),False,0.0
+3.26.199.107:44096,3.26.199.107,44096,socks5,elite,0.658,True,True,False,AU,Australia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-2),False,0.0
+174.75.211.222:4145,174.75.211.222,4145,socks5,elite,0.67,False,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications,False,0.0
+139.59.1.14:8080,139.59.1.14,8080,http,elite,0.674,True,True,False,IN,India,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+185.207.128.237:3129,185.207.128.237,3129,http,elite,0.729,True,True,False,GE,Georgia,residential,AS42140 New Georgia LLC,New Georgia LLC,False,0.0
+16.26.208.68:5523,16.26.208.68,5523,socks5,elite,0.734,True,True,False,AU,Australia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-4),False,0.0
+157.90.113.23:9052,157.90.113.23,9052,socks5,elite,0.75,True,True,False,DE,Germany,datacenter,AS24940 Hetzner Online GmbH,Hetzner,False,0.0
+174.64.199.79:4145,174.64.199.79,4145,socks5,elite,0.765,False,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications Inc.,False,0.0
+3.106.248.225:38696,3.106.248.225,38696,socks5,elite,0.78,False,True,False,AU,Australia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-2),False,0.0
+3.106.248.225:45614,3.106.248.225,45614,socks5,elite,0.795,False,True,False,AU,Australia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-2),False,0.0
+174.77.111.198:49547,174.77.111.198,49547,socks5,elite,0.801,False,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications,False,0.0
+47.129.105.10:11238,47.129.105.10,11238,socks5,elite,0.803,False,True,False,SG,Singapore,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-1),False,0.0
+203.19.38.114:1080,203.19.38.114,1080,http,elite,0.806,False,True,False,CN,China,residential,AS23764 CTGNet,China Telecom Global networks,False,0.0
+47.129.105.10:39799,47.129.105.10,39799,socks5,elite,0.806,False,True,False,SG,Singapore,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-1),False,0.0
+18.224.94.46:22524,18.224.94.46,22524,socks5,elite,0.81,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+3.106.248.225:2257,3.106.248.225,2257,socks5,elite,0.81,False,True,False,AU,Australia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-2),False,0.0
+54.198.140.56:50750,54.198.140.56,50750,socks5,elite,0.811,True,True,False,US,United States,datacenter,"AS14618 Amazon.com, Inc.",AWS EC2 (us-east-1),False,0.0
+47.129.105.10:22079,47.129.105.10,22079,socks5,elite,0.811,False,True,False,SG,Singapore,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-1),False,0.0
+18.224.94.46:12480,18.224.94.46,12480,socks5,elite,0.813,False,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+47.129.105.10:29894,47.129.105.10,29894,socks5,elite,0.814,False,True,False,SG,Singapore,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-1),False,0.0
+18.224.94.46:10366,18.224.94.46,10366,socks5,elite,0.817,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+18.224.94.46:42945,18.224.94.46,42945,socks5,elite,0.817,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+217.198.9.120:80,217.198.9.120,80,http,elite,0.818,False,True,False,RU,Russia,residential,"AS9123 JSC ""TIMEWEB""",TimeWeb Ltd,False,0.0
+18.224.94.46:48035,18.224.94.46,48035,socks5,elite,0.819,False,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+97.74.87.226:80,97.74.87.226,80,http,elite,0.823,False,True,False,SG,Singapore,datacenter,"AS26496 GoDaddy.com, LLC","GoDaddy.com, LLC",False,0.0
+47.129.105.10:30187,47.129.105.10,30187,socks5,elite,0.824,False,True,False,SG,Singapore,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-1),False,0.0
+143.42.66.91:80,143.42.66.91,80,http,elite,0.848,False,True,False,SG,Singapore,datacenter,AS63949 Akamai Connected Cloud,Linode,False,0.0
+103.68.84.25:8889,103.68.84.25,8889,http,elite,0.894,False,True,False,VN,Vietnam,residential,AS135918 VIET DIGITAL TECHNOLOGY LIABILITY COMPANY,Mind Technology Limited Liability Company,False,0.0
+103.65.237.92:5678,103.65.237.92,5678,http,elite,0.895,False,True,False,ID,Indonesia,residential,AS135450 PT Berkah Solusi Teknologi Informasi,PT Berkah Solusi Teknologi Informasi,False,0.0
+139.227.221.198:8085,139.227.221.198,8085,http,elite,0.929,False,True,False,CN,China,datacenter,AS17621 China Unicom Shanghai network,China Unicom,False,0.0
+45.186.23.2:8080,45.186.23.2,8080,http,elite,0.935,False,True,False,AR,Argentina,residential,AS269798 BARTOLOME NICOLAS MATIAS (NBNET),Bartolome Nicolas Matias,False,0.0
+16.51.53.116:20904,16.51.53.116,20904,socks5,elite,0.941,False,True,False,AU,Australia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-4),False,0.0
+115.127.31.66:8080,115.127.31.66,8080,http,elite,0.952,False,True,False,BD,Bangladesh,residential,AS24342 BRACNet Limited,bracNet,False,0.0
+49.207.7.77:8080,49.207.7.77,8080,http,elite,0.961,True,True,False,IN,India,residential,"AS18209 Atria Convergence Technologies Ltd.,",Beam Telecom Pvt Ltd,False,0.0
+54.198.140.56:28349,54.198.140.56,28349,socks5,elite,0.971,True,True,False,US,United States,datacenter,"AS14618 Amazon.com, Inc.",AWS EC2 (us-east-1),False,0.0
+52.195.147.51:44076,52.195.147.51,44076,socks5,elite,0.984,False,True,False,JP,Japan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-northeast-1),False,0.0
+103.99.175.54:8080,103.99.175.54,8080,http,elite,1.017,False,True,False,PG,Papua New Guinea,residential,AS136940 ComSat Ltd,ComSat Ltd,False,0.0
+13.245.183.150:47299,13.245.183.150,47299,socks5,elite,1.028,True,True,False,ZA,South Africa,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (af-south-1),False,0.0
+196.251.131.85:8080,196.251.131.85,8080,http,elite,1.028,False,True,False,ZA,South Africa,residential,AS327996 Accelerit Technologies PTY LTD,Accelerit,False,0.0
+121.241.64.115:8080,121.241.64.115,8080,http,elite,1.033,True,True,False,IN,India,residential,AS4755 TATA Communications formerly VSNL is Leading ISP,VSNL,False,0.0
+13.245.183.150:25794,13.245.183.150,25794,socks5,elite,1.038,True,True,False,ZA,South Africa,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (af-south-1),False,0.0
+91.207.183.126:443,91.207.183.126,443,http,elite,1.044,True,True,False,RU,Russia,residential,AS33993 UFO Hosting LLC,UFO Hosting LLC,False,0.0
+52.195.147.51:33851,52.195.147.51,33851,socks5,elite,1.069,False,True,False,JP,Japan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-northeast-1),False,0.0
+44.200.234.67:13521,44.200.234.67,13521,socks5,elite,1.077,True,True,False,US,United States,datacenter,"AS14618 Amazon.com, Inc.",AWS EC2 (us-east-1),False,0.0
+174.75.211.193:4145,174.75.211.193,4145,socks5,elite,1.081,False,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications,False,0.0
+43.213.79.120:30543,43.213.79.120,30543,socks5,elite,1.101,True,True,False,TW,Taiwan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-east-2),False,0.0
+139.59.1.14:1080,139.59.1.14,1080,socks5,elite,1.124,True,True,False,IN,India,datacenter,"AS14061 DigitalOcean, LLC","DigitalOcean, LLC",False,0.0
+3.21.247.154:13066,3.21.247.154,13066,socks5,elite,1.125,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+3.21.247.154:34038,3.21.247.154,34038,socks5,elite,1.138,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+3.21.247.154:15100,3.21.247.154,15100,socks5,elite,1.139,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+3.21.247.154:55517,3.21.247.154,55517,socks5,elite,1.149,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+3.21.247.154:4478,3.21.247.154,4478,socks5,elite,1.149,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+52.195.147.51:17032,52.195.147.51,17032,socks5,elite,1.156,False,True,False,JP,Japan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-northeast-1),False,0.0
+52.195.147.51:49613,52.195.147.51,49613,socks5,elite,1.156,False,True,False,JP,Japan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-northeast-1),False,0.0
+52.195.147.51:31513,52.195.147.51,31513,socks5,elite,1.157,False,True,False,JP,Japan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-northeast-1),False,0.0
+52.195.147.51:26814,52.195.147.51,26814,socks5,elite,1.158,False,True,False,JP,Japan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-northeast-1),False,0.0
+52.195.147.51:32550,52.195.147.51,32550,socks5,elite,1.163,False,True,False,JP,Japan,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-northeast-1),False,0.0
+94.20.247.34:8080,94.20.247.34,8080,http,elite,1.17,True,True,False,AZ,Azerbaijan,residential,AS49345 BEEONLINE OJSC,Delta Telecom,False,0.0
+184.182.240.211:4145,184.182.240.211,4145,socks5,elite,1.195,True,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications Inc.,False,0.0
+44.200.234.67:520,44.200.234.67,520,socks5,elite,1.208,True,True,False,US,United States,datacenter,"AS14618 Amazon.com, Inc.",AWS EC2 (us-east-1),False,0.0
+35.43.85.195:27119,35.43.85.195,27119,socks5,elite,1.21,False,True,False,ES,Spain,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-south-2),False,0.0
+35.43.85.195:30548,35.43.85.195,30548,socks5,elite,1.211,False,True,False,ES,Spain,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-south-2),False,0.0
+35.43.85.195:21888,35.43.85.195,21888,socks5,elite,1.211,False,True,False,ES,Spain,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-south-2),False,0.0
+35.43.85.195:42552,35.43.85.195,42552,socks5,elite,1.213,False,True,False,ES,Spain,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-south-2),False,0.0
+35.43.85.195:46393,35.43.85.195,46393,socks5,elite,1.216,False,True,False,ES,Spain,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-south-2),False,0.0
+47.75.7.107:443,47.75.7.107,443,http,elite,1.219,False,True,False,HK,Hong Kong,datacenter,"AS45102 Alibaba (US) Technology Co., Ltd.",Alibaba Cloud - HK,False,0.0
+121.169.46.116:1090,121.169.46.116,1090,socks5,elite,1.239,True,True,False,KR,South Korea,residential,AS4766 Korea Telecom,Sudogwongangnambonbujang,False,0.0
+35.43.85.195:23656,35.43.85.195,23656,socks5,elite,1.24,False,True,False,ES,Spain,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-south-2),False,0.0
+35.183.78.223:44367,35.183.78.223,44367,socks5,elite,1.243,False,True,False,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-central-1),False,0.0
+35.183.78.223:11826,35.183.78.223,11826,socks5,elite,1.249,False,True,False,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-central-1),False,0.0
+122.187.52.182:1080,122.187.52.182,1080,socks5,elite,1.249,True,True,False,IN,India,residential,AS9498 BHARTI Airtel Ltd.,Bharti Telenet Ltd.,False,0.0
+35.183.78.223:12619,35.183.78.223,12619,socks5,elite,1.251,True,True,False,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-central-1),False,0.0
+35.183.78.223:27473,35.183.78.223,27473,socks5,elite,1.252,True,True,False,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-central-1),False,0.0
+35.183.78.223:30799,35.183.78.223,30799,socks5,elite,1.252,True,True,False,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-central-1),False,0.0
+35.183.78.223:4643,35.183.78.223,4643,socks5,elite,1.254,False,True,False,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-central-1),False,0.0
+13.239.253.213:11002,13.239.253.213,11002,socks5,elite,1.285,True,True,False,AU,Australia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-2),False,0.0
+13.239.253.213:33039,13.239.253.213,33039,socks5,elite,1.289,True,True,False,AU,Australia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-2),False,0.0
+44.200.234.67:27878,44.200.234.67,27878,socks5,elite,1.317,False,True,False,US,United States,datacenter,"AS14618 Amazon.com, Inc.",AWS EC2 (us-east-1),False,0.0
+35.43.85.195:43715,35.43.85.195,43715,socks5,elite,1.344,False,True,False,ES,Spain,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-south-2),False,0.0
+43.216.197.62:10801,43.216.197.62,10801,socks5,elite,1.354,True,True,False,MY,Malaysia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-5),False,0.0
+43.216.197.62:31037,43.216.197.62,31037,socks5,elite,1.367,True,True,False,MY,Malaysia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-5),False,0.0
+35.43.246.3:11288,35.43.246.3,11288,socks5,elite,1.446,True,True,False,ES,Spain,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-south-2),False,0.0
+78.12.246.254:42517,78.12.246.254,42517,socks5,elite,1.478,False,True,False,MX,Mexico,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (mx-central-1),False,0.0
+78.12.246.254:55893,78.12.246.254,55893,socks5,elite,1.481,False,True,False,MX,Mexico,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (mx-central-1),False,0.0
+78.12.246.254:24847,78.12.246.254,24847,socks5,elite,1.586,False,True,False,MX,Mexico,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (mx-central-1),False,0.0
+63.180.203.233:29119,63.180.203.233,29119,socks5,elite,1.603,False,True,False,DE,Germany,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-central-1),False,0.0
+63.180.203.233:8689,63.180.203.233,8689,socks5,elite,1.614,False,True,False,DE,Germany,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-central-1),False,0.0
+63.180.203.233:20052,63.180.203.233,20052,socks5,elite,1.615,False,True,False,DE,Germany,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-central-1),False,0.0
+63.180.203.233:8008,63.180.203.233,8008,socks5,elite,1.621,False,True,False,DE,Germany,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-central-1),False,0.0
+63.180.203.233:41256,63.180.203.233,41256,socks5,elite,1.626,False,True,False,DE,Germany,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-central-1),False,0.0
+119.51.65.228:8085,119.51.65.228,8085,http,elite,1.665,False,True,False,CN,China,datacenter,AS4837 CHINA UNICOM China169 Backbone,CNC Group CHINA169 Jilin Province Network,False,0.0
+15.232.45.244:54261,15.232.45.244,54261,socks5,elite,1.727,True,True,False,ID,Indonesia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-3),False,0.0
+15.232.45.244:8319,15.232.45.244,8319,socks5,elite,1.729,True,True,False,ID,Indonesia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-3),False,0.0
+15.232.45.244:40795,15.232.45.244,40795,socks5,elite,1.729,True,True,False,ID,Indonesia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-3),False,0.0
+122.187.52.182:8080,122.187.52.182,8080,http,elite,1.733,True,True,False,IN,India,residential,AS9498 BHARTI Airtel Ltd.,Bharti Telenet Ltd.,False,0.0
+43.202.114.177:23572,43.202.114.177,23572,socks5,elite,1.882,False,True,False,KR,South Korea,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-northeast-2),False,0.0
+78.12.246.254:50625,78.12.246.254,50625,socks5,elite,1.893,False,True,False,MX,Mexico,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (mx-central-1),False,0.0
+78.12.246.254:20386,78.12.246.254,20386,socks5,elite,1.906,False,True,False,MX,Mexico,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (mx-central-1),False,0.0
+43.202.114.177:12480,43.202.114.177,12480,socks5,elite,1.935,True,True,False,KR,South Korea,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-northeast-2),False,0.0
+43.202.114.177:55922,43.202.114.177,55922,socks5,elite,1.935,True,True,False,KR,South Korea,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-northeast-2),False,0.0
+43.202.114.177:51815,43.202.114.177,51815,socks5,elite,1.936,True,True,False,KR,South Korea,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-northeast-2),False,0.0
+43.202.114.177:3125,43.202.114.177,3125,socks5,elite,1.936,True,True,False,KR,South Korea,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-northeast-2),False,0.0
+43.198.78.37:3400,43.198.78.37,3400,socks5,elite,1.938,True,True,False,HK,Hong Kong,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-east-1),False,0.0
+43.202.114.177:18893,43.202.114.177,18893,socks5,elite,1.942,True,True,False,KR,South Korea,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-northeast-2),False,0.0
+43.198.78.37:41331,43.198.78.37,41331,socks5,elite,1.947,True,True,False,HK,Hong Kong,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-east-1),False,0.0
+43.198.78.37:4940,43.198.78.37,4940,socks5,elite,1.947,True,True,False,HK,Hong Kong,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-east-1),False,0.0
+43.198.78.37:10005,43.198.78.37,10005,socks5,elite,1.948,True,True,False,HK,Hong Kong,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-east-1),False,0.0
+43.198.78.37:10799,43.198.78.37,10799,socks5,elite,1.956,True,True,False,HK,Hong Kong,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-east-1),False,0.0
+13.203.208.22:49960,13.203.208.22,49960,socks5,elite,1.991,True,True,False,IN,India,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-south-1),False,0.0
+13.203.208.22:472,13.203.208.22,472,socks5,elite,2.001,True,True,False,IN,India,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-south-1),False,0.0
+13.203.208.22:52902,13.203.208.22,52902,socks5,elite,2.01,True,True,False,IN,India,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-south-1),False,0.0
+13.203.208.22:29684,13.203.208.22,29684,socks5,elite,2.01,True,True,False,IN,India,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-south-1),False,0.0
+13.203.208.22:33983,13.203.208.22,33983,socks5,elite,2.01,True,True,False,IN,India,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-south-1),False,0.0
+18.144.86.139:12612,18.144.86.139,12612,socks5,elite,2.171,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-west-1),False,0.0
+114.79.168.18:1080,114.79.168.18,1080,socks5,elite,2.195,True,True,False,IN,India,residential,AS45769 D-Vois Broadband Pvt Ltd,DVOIS,False,0.0
+77.232.41.205:80,77.232.41.205,80,http,elite,2.305,True,True,False,RU,Russia,residential,AS212441 Cloud assets LLC,Cloud assets LLC,False,0.0
+121.241.64.115:1080,121.241.64.115,1080,socks5,elite,2.344,True,True,False,IN,India,residential,AS4755 TATA Communications formerly VSNL is Leading ISP,VSNL,False,0.0
+65.108.159.129:4145,65.108.159.129,4145,http,elite,2.475,True,True,False,FI,Finland,datacenter,AS24940 Hetzner Online GmbH,Hetzner Online GmbH,False,0.0
+108.137.124.195:20530,108.137.124.195,20530,socks5,elite,2.525,True,True,False,ID,Indonesia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-3),False,0.0
+78.12.246.254:15879,78.12.246.254,15879,socks5,elite,2.567,False,True,False,MX,Mexico,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (mx-central-1),False,0.0
+78.12.246.254:56698,78.12.246.254,56698,socks5,elite,2.567,False,True,False,MX,Mexico,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (mx-central-1),False,0.0
+16.174.124.173:39790,16.174.124.173,39790,socks5,elite,2.612,False,True,False,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-west-1),False,0.0
+16.174.124.173:57005,16.174.124.173,57005,socks5,elite,2.613,False,True,False,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-west-1),False,0.0
+16.174.124.173:22376,16.174.124.173,22376,socks5,elite,2.614,False,True,False,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-west-1),False,0.0
+16.174.124.173:49762,16.174.124.173,49762,socks5,elite,2.619,False,True,False,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-west-1),False,0.0
+16.174.124.173:34439,16.174.124.173,34439,socks5,elite,2.624,False,True,False,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-west-1),False,0.0
+56.112.93.245:5443,56.112.93.245,5443,socks5,elite,2.72,True,True,False,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-west-1),False,0.0
+56.112.93.245:60,56.112.93.245,60,socks5,elite,2.727,True,True,False,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-west-1),False,0.0
+56.112.93.245:3576,56.112.93.245,3576,socks5,elite,2.73,True,True,False,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-west-1),False,0.0
+108.137.124.195:28930,108.137.124.195,28930,socks5,elite,2.848,True,True,False,ID,Indonesia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-3),False,0.0
+108.137.124.195:9001,108.137.124.195,9001,socks5,elite,2.851,True,True,False,ID,Indonesia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-3),False,0.0
+78.12.136.220:57383,78.12.136.220,57383,socks5,elite,2.862,True,True,False,MX,Mexico,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (mx-central-1),False,0.0
+78.12.136.220:15713,78.12.136.220,15713,socks5,elite,2.862,True,True,False,MX,Mexico,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (mx-central-1),False,0.0
+78.12.136.220:40089,78.12.136.220,40089,socks5,elite,2.865,True,True,False,MX,Mexico,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (mx-central-1),False,0.0
+16.51.5.77:23421,16.51.5.77,23421,socks5,elite,2.933,False,True,False,AU,Australia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-4),False,0.0
+16.51.5.77:10450,16.51.5.77,10450,socks5,elite,2.936,False,True,False,AU,Australia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-4),False,0.0
+16.51.5.77:916,16.51.5.77,916,socks5,elite,2.937,False,True,False,AU,Australia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-4),False,0.0
+16.51.5.77:20259,16.51.5.77,20259,socks5,elite,2.944,False,True,False,AU,Australia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-4),False,0.0
+18.222.28.236:9400,18.222.28.236,9400,socks5,elite,3.181,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+18.222.28.236:54534,18.222.28.236,54534,socks5,elite,3.182,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+18.222.28.236:56622,18.222.28.236,56622,socks5,elite,3.186,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+51.94.221.175:25388,51.94.221.175,25388,socks5,elite,3.298,True,True,False,ES,Spain,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-south-2),False,0.0
+51.94.221.175:19225,51.94.221.175,19225,socks5,elite,3.3,True,True,False,ES,Spain,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-south-2),False,0.0
+51.94.221.175:2341,51.94.221.175,2341,socks5,elite,3.301,True,True,False,ES,Spain,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-south-2),False,0.0
+51.94.221.175:10707,51.94.221.175,10707,socks5,elite,3.306,True,True,False,ES,Spain,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-south-2),False,0.0
+3.231.160.150:24847,3.231.160.150,24847,socks5,elite,3.352,True,True,False,US,United States,datacenter,"AS14618 Amazon.com, Inc.",AWS EC2 (us-east-1),False,0.0
+13.245.161.189:21795,13.245.161.189,21795,socks5,elite,3.383,True,True,False,ZA,South Africa,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (af-south-1),False,0.0
+13.245.161.189:18817,13.245.161.189,18817,socks5,elite,3.384,True,True,False,ZA,South Africa,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (af-south-1),False,0.0
+13.245.161.189:4201,13.245.161.189,4201,socks5,elite,3.385,False,True,False,ZA,South Africa,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (af-south-1),False,0.0
+13.245.161.189:17891,13.245.161.189,17891,socks5,elite,3.385,False,True,False,ZA,South Africa,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (af-south-1),False,0.0
+13.245.161.189:43064,13.245.161.189,43064,socks5,elite,3.385,False,True,False,ZA,South Africa,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (af-south-1),False,0.0
+13.245.161.189:26011,13.245.161.189,26011,socks5,elite,3.387,True,True,False,ZA,South Africa,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (af-south-1),False,0.0
+194.76.154.247:443,194.76.154.247,443,http,elite,3.415,True,True,False,CY,Cyprus,residential,AS34534 FBW NETWORKS SAS,Beafort Limited,False,0.0
+49.207.7.77:1080,49.207.7.77,1080,socks5,elite,3.703,True,True,False,IN,India,residential,"AS18209 Atria Convergence Technologies Ltd.,",Beam Telecom Pvt Ltd,False,0.0
+113.219.237.113:25565,113.219.237.113,25565,socks5,elite,3.853,True,True,False,CN,China,datacenter,AS63835 CT HuNan Changsha IDC,Chinanet HN,False,0.0
+3.96.141.200:50220,3.96.141.200,50220,socks5,elite,3.878,True,True,False,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-central-1),False,0.0
+3.96.141.200:48198,3.96.141.200,48198,socks5,elite,3.88,True,True,False,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-central-1),False,0.0
+3.96.141.200:3629,3.96.141.200,3629,socks5,elite,3.881,True,True,False,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-central-1),False,0.0
+51.16.4.39:32508,51.16.4.39,32508,socks5,elite,3.898,True,True,False,IL,Israel,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (il-central-1),False,0.0
+51.16.4.39:3767,51.16.4.39,3767,socks5,elite,3.902,True,True,False,IL,Israel,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (il-central-1),False,0.0
+40.177.104.199:34159,40.177.104.199,34159,socks5,elite,4.072,True,True,False,CA,Canada,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ca-west-1),False,0.0
+98.81.204.137:7404,98.81.204.137,7404,socks5,elite,4.308,False,True,False,US,United States,datacenter,"AS14618 Amazon.com, Inc.",AWS EC2 (us-east-1),False,0.0
+184.182.240.12:4145,184.182.240.12,4145,socks5,elite,4.649,True,True,False,US,United States,residential,AS22773 Cox Communications Inc.,Cox Communications Inc.,False,0.0
+16.176.232.186:40149,16.176.232.186,40149,socks5,elite,4.845,True,True,False,AU,Australia,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-2),False,0.0
+52.214.92.206:59594,52.214.92.206,59594,socks5,elite,5.021,True,True,False,IE,Ireland,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-west-1),False,0.0
+52.214.92.206:7629,52.214.92.206,7629,socks5,elite,5.03,True,True,False,IE,Ireland,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-west-1),False,0.0
+3.21.156.147:56,3.21.156.147,56,socks5,elite,5.508,False,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+3.21.156.147:35103,3.21.156.147,35103,socks5,elite,5.508,False,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-east-2),False,0.0
+113.219.237.113:27192,113.219.237.113,27192,socks5,elite,5.614,False,True,False,CN,China,datacenter,AS63835 CT HuNan Changsha IDC,Chinanet HN,False,0.0
+51.85.44.162:2828,51.85.44.162,2828,socks5,elite,5.619,True,True,False,IL,Israel,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (il-central-1),False,0.0
+140.238.32.108:3128,140.238.32.108,3128,http,elite,5.721,True,True,False,JP,Japan,datacenter,AS31898 Oracle Corporation,Oracle Cloud Infrastructure (ap-tokyo-1),False,0.0
+52.214.92.206:26553,52.214.92.206,26553,socks5,elite,5.996,True,True,False,IE,Ireland,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-west-1),False,0.0
+16.18.22.211:20217,16.18.22.211,20217,socks5,elite,6.376,True,True,False,CH,Switzerland,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-central-2),False,0.0
+16.18.22.211:8342,16.18.22.211,8342,socks5,elite,6.422,True,True,False,CH,Switzerland,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-central-2),False,0.0
+98.170.57.231:4145,98.170.57.231,4145,socks5,elite,6.797,True,True,False,US,United States,residential,"AS22773 Cox Communications, LLC",Cox Communications,False,0.0
+34.207.102.197:8962,34.207.102.197,8962,socks5,elite,6.973,False,True,False,US,United States,datacenter,"AS14618 Amazon.com, Inc.",AWS EC2 (us-east-1),False,0.0
+34.207.102.197:58918,34.207.102.197,58918,socks5,elite,6.978,False,True,False,US,United States,datacenter,"AS14618 Amazon.com, Inc.",AWS EC2 (us-east-1),False,0.0
+113.219.237.113:24447,113.219.237.113,24447,socks5,elite,8.939,False,True,False,CN,China,datacenter,AS63835 CT HuNan Changsha IDC,Chinanet HN,False,0.0
+13.215.184.250:33165,13.215.184.250,33165,socks5,elite,9.994,True,True,False,SG,Singapore,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-1),False,0.0
+13.215.184.250:58028,13.215.184.250,58028,socks5,elite,9.995,True,True,False,SG,Singapore,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-1),False,0.0
+13.215.184.250:13564,13.215.184.250,13564,socks5,elite,10.013,True,True,False,SG,Singapore,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-southeast-1),False,0.0
+34.221.124.45:23826,34.221.124.45,23826,socks5,elite,11.611,True,True,False,US,United States,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (us-west-2),False,0.0
+8.208.104.52:1080,8.208.104.52,1080,socks5,elite,12.051,False,True,False,GB,United Kingdom,datacenter,"AS45102 Alibaba (US) Technology Co., Ltd.",Aliyun Computing Co.,False,0.0
+15.217.107.97:42547,15.217.107.97,42547,socks5,elite,12.373,True,True,False,ES,Spain,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (eu-south-2),False,0.0
+82.152.132.17:40000,82.152.132.17,40000,socks5,elite,19.293,True,True,False,RO,Romania,residential,AS60982 X-ZONE IT SRL,MotorSport Vision Ltd,False,0.0
+13.233.172.115:45767,13.233.172.115,45767,socks5,elite,19.466,True,True,False,IN,India,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-south-1),False,0.0
+13.233.172.115:4833,13.233.172.115,4833,socks5,elite,19.505,True,True,False,IN,India,datacenter,"AS16509 Amazon.com, Inc.",AWS EC2 (ap-south-1),False,0.0
+113.219.237.113:24518,113.219.237.113,24518,socks5,elite,20.654,True,True,False,CN,China,datacenter,AS63835 CT HuNan Changsha IDC,Chinanet HN,False,0.0
